@@ -61,7 +61,7 @@ struct MeshInstance {
  *
  * This class manages loading multiple meshes and provides unified node/element
  * arrays where element indices are automatically shifted to account for
- * the combined node array. This is useful for collision detection and
+ * the combined node array. This is useful for visualization and
  * other operations that need to work with multiple meshes simultaneously.
  */
 class MeshManager {

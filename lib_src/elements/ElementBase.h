@@ -8,7 +8,7 @@
  *          concrete GPU element data types (ANCF3243, ANCF3443, FEAT10).
  *          Provides virtual accessors for coefficients, beams/elements,
  *          mass/force/constraint storage, and type tagging used by the
- *          synchronized solvers and collision modules.
+ *          synchronized solvers.
  *==============================================================
  *==============================================================*/
 

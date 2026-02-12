@@ -32,23 +32,6 @@ cc_test(
 )
 
 cc_test(
-    name = "utest_collision",
-    srcs = ["utest_collision.cc"],
-    copts = ["--std=c++17"],
-    data = ["//:data_meshes"],
-    deps = [
-        "//lib_src/collision:hydroelastic_broadphase",
-        "//lib_src/collision:hydroelastic_narrowphase",
-        "//lib_utils:cpu_utils",
-        "//lib_utils:mesh_manager",
-        "//lib_utils:mesh_utils",
-        "//lib_utils:visualization_utils",
-        "@eigen//:eigen",
-        "@googletest//:gtest_main",
-    ],
-)
-
-cc_test(
     name = "utest_sparse_mass",
     srcs = ["utest_sparse_mass.cc"],
     copts = ["--std=c++17"],

@@ -44,31 +44,10 @@ cc_library(
 )
 
 cc_library(
-    name = "surface_trimesh",
-    srcs = ["surface_trimesh.cc"],
-    hdrs = ["surface_trimesh.h"],
-    copts = ["--std=c++17"],
-    deps = ["@eigen//:eigen"],
-)
-
-cc_library(
-    name = "surface_trimesh_extract",
-    srcs = ["surface_trimesh_extract.cc"],
-    hdrs = ["surface_trimesh_extract.h"],
-    copts = ["--std=c++17"],
-    deps = [
-        ":mesh_manager",
-        ":surface_trimesh",
-        "@eigen//:eigen",
-    ],
-)
-
-cc_library(
     name = "visualization_utils",
     hdrs = ["visualization_utils.h"],
     copts = ["--std=c++17"],
     deps = [
-        "//lib_src/collision:hydroelastic_narrowphase",
         "@eigen//:eigen",
     ],
 )
@@ -79,11 +58,4 @@ cc_library(
     hdrs = ["csv_utils.h"],
     copts = ["--std=c++17"],
     deps = ["@eigen//:eigen"],
-)
-
-cc_library(
-    name = "collision_system_interface_shim",
-    hdrs = ["collision_system_interface.h"],
-    copts = ["--std=c++17"],
-    deps = ["//lib_src/collision:collision_system_interface"],
 )
