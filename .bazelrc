@@ -1,5 +1,5 @@
 build --enable_bzlmod
-build --lockfile_mode=error
+build --lockfile_mode=off
 build --cxxopt=-std=c++17
 build --host_cxxopt=-std=c++17
 
