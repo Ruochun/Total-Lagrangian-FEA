@@ -1,5 +1,6 @@
 bazel-*
 .bazel_*
+MODULE.bazel.lock
 .DS_Store
 **/.DS_Store
 .vscode
